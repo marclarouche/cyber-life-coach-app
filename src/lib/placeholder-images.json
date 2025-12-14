@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "product-nomad",
+      "description": "A person working on a laptop in a scenic travel location.",
+      "imageUrl": "https://images.unsplash.com/photo-1741795834736-27b331f7f4cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bGFwdG9wJTIwdHJhdmVsfGVufDB8fHx8MTc2NTc1MzQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop travel"
+    },
+    {
+      "id": "product-nonprofit",
+      "description": "A group of volunteers working together for a community cause.",
+      "imageUrl": "https://images.unsplash.com/photo-1551386170-8b63c22c94e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb21tdW5pdHklMjBoZWxwfGVufDB8fHx8MTc2NTc1MzQwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community help"
+    },
+    {
+      "id": "product-retiree",
+      "description": "A senior person smiling while using a computer or tablet.",
+      "imageUrl": "https://images.unsplash.com/photo-1664382950513-939431ef4e5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzZW5pb3IlMjBjb21wdXRlcnxlbnwwfHx8fDE3NjU3NTM0MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "senior computer"
+    },
+    {
+      "id": "product-journalist",
+      "description": "A journalist taking notes or recording an interview, focusing on the tools of the trade.",
+      "imageUrl": "https://images.unsplash.com/photo-1540312479395-6b36e14a5961?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcmVzcyUyMG5ld3N8ZW58MHx8fHwxNzY1NzUzNDA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "press news"
+    }
+  ]
 }
