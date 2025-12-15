@@ -1,0 +1,5 @@
+To open this project in VSCode, you need to open the folder that contains this file.
+
+You can usually find the full path of your project in the title bar at the very top of the Firebase Studio application window.
+
+Once you find the folder on your computer, open VSCode and go to "File" > "Open Folder..." and select it.
